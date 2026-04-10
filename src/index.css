@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+	color-scheme: light;
+	--latte-sky: #04a5e5;
+	--latte-peach: #fe640b;
+	--latte-lavender: #7287fd;
+	--latte-text: #4c4f69;
+}
+
+@layer base {
+	html,
+	body,
+	#root {
+		min-height: 100%;
+	}
+
+	body {
+		margin: 0;
+		background-color: #eff1f5;
+		color: #4c4f69;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+		font-family: "Manrope", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+		background-image:
+			radial-gradient(circle at 15% 20%, color-mix(in srgb, var(--latte-sky) 12%, transparent) 0, transparent 38%),
+			radial-gradient(circle at 85% 5%, color-mix(in srgb, var(--latte-peach) 10%, transparent) 0, transparent 36%),
+			linear-gradient(180deg, #eff1f5 0%, #e6e9ef 100%);
+		background-attachment: fixed;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	*::selection {
+		background-color: color-mix(in srgb, var(--latte-lavender) 35%, white);
+		color: var(--latte-text);
+	}
+}
